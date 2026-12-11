@@ -10,6 +10,8 @@ Most directories in the main list want a page that explains what your tool does.
 | memos.page | Yes | No | One `POST` of raw Markdown | No | Immutable; no edit after publishing; renders Markdown links as normal links |
 | markdrop.in | Yes | No | `POST` to its documents API | No | Send Markdown, not a full HTML page: full HTML documents are only rendered client-side |
 | pastehtml.assoli.site | Yes | No | `POST` of an HTML file | No | Each paste gets its own subdomain; keep the update token to edit later |
+| deed.page | Yes | No (token returned on first publish) | `POST` of files to its sites API | Yes | Free sites show a small "Published with" badge; save the token, it is shown once |
+| text.is | Yes | No | Web form (Markdown) with an optional custom URL and edit code | No | Markdown links render as normal links; keep the edit code to change the page later |
 
 ## What a good guide page looks like
 
@@ -45,6 +47,14 @@ Cloudflare Pages:
 - [Mermaid Sequence Diagrams for API Documentation](https://mermaid-sequence-api-docs.pages.dev/)
 - [Markdown to HTML: Copying a Note Into a CMS, Email or Docs Site](https://markdown-to-html-notes.pages.dev/)
 - [Turning an AI Assistant's Markdown Reply Into a Readable Document](https://ai-reply-markdown-cleanup.pages.dev/)
+- [ChatGPT image metadata in a blog header or a slide](https://chatgpt-image-metadata-explained.pages.dev/)
+- [How to check Content Credentials on an image a source sent you](https://check-content-credentials-guide.pages.dev/)
+- [Use a metadata remover before the file goes live](https://ai-photo-metadata-remover-guide.pages.dev/)
+- [AI info label on Instagram: a photographer's check before the upload](https://instagram-ai-info-label-guide.pages.dev/)
+- [Remove metadata from PDF before a client or recruiter opens it](https://pdf-metadata-before-sending.pages.dev/)
+- [Clean photo metadata before delivery to the client](https://photographer-delivery-metadata-checklist.pages.dev/)
+- [Remove metadata from PNG before the handoff](https://png-metadata-chunks-guide.pages.dev/)
+- [Remove XMP and IPTC metadata before a licensed file goes out](https://xmp-iptc-fields-explained.pages.dev/)
 
 GitHub Pages:
 - [Preparing the parent meeting for a fluid reasoning index](https://kibovrwa.github.io/fri-classroom-notes/)
@@ -57,6 +67,12 @@ GitHub Pages:
 - [Staged kitchen photos: what has to stay as photographed](https://kibovrwa.github.io/staged-kitchen-photo-limits/)
 - [Free staging previews: what to judge before you pay](https://kibovrwa.github.io/free-staging-preview-notes/)
 - [Printing a Markdown Note: Browser Print Dialog Settings Explained](https://kibovrwa.github.io/markdown-print-settings/)
+- [Batch remove AI metadata across a catalog or a campaign set](https://kibovrwa.github.io/photo-metadata-removal-by-platform/batch-image-metadata-workflow/)
+- [Remove C2PA from the box beside the pixels](https://kibovrwa.github.io/photo-metadata-removal-by-platform/c2pa-manifest-removal-notes/)
+- [Remove metadata from HEIC photos before you send them](https://kibovrwa.github.io/photo-metadata-removal-by-platform/iphone-heic-location-cleanup/)
+- [Does a Screenshot Remove AI Metadata From the File You Save?](https://kibovrwa.github.io/screenshot-vs-ai-metadata/)
+- [Stable Diffusion PNG metadata on the copy you publish](https://kibovrwa.github.io/photo-metadata-removal-by-platform/sd-png-parameters-notes/)
+- [Can you remove SynthID from a picture you already saved?](https://kibovrwa.github.io/photo-metadata-removal-by-platform/synthid-vs-metadata-notes/)
 
 Cloudflare Workers (`*.workers.dev`, static assets from a Worker):
 - [Caption templates for virtually staged listing photos](https://virtual-staging-caption-templates.phtechgroup.workers.dev/)
@@ -64,8 +80,15 @@ Cloudflare Workers (`*.workers.dev`, static assets from a Worker):
 - [Previewing Confidential Markdown Without Uploading It](https://private-markdown-preview.phtechgroup.workers.dev/)
 - [Mermaid Gantt Charts for Small Project Plans](https://mermaid-gantt-plans.phtechgroup.workers.dev/)
 - [Reading a Folder of Markdown Notes in the Browser](https://markdown-folder-reading.phtechgroup.workers.dev/)
+- [Instagram still shows AI info: a checklist for a clean file](https://instagram-ai-label-still-showing.phtechgroup.workers.dev/)
+- [Remove metadata from product images before a home shop lists them](https://product-photo-metadata-sellers.phtechgroup.workers.dev/)
+- [Remove metadata from WebP before the page goes live](https://webp-metadata-cleanup.phtechgroup.workers.dev/)
+- [Content Credentials for the photos you publish](https://content-credentials-primer.phtechgroup.workers.dev/)
 
-No-login hosts (memos.page, markdrop.in, pastehtml.assoli.site):
+No-login hosts (memos.page, markdrop.in, pastehtml.assoli.site, deed.page, text.is):
 - [A Markdown Meeting Notes Template That Stays Readable](https://memos.page/cc192e4b-4776-4190-96ed-a7f64703545c)
 - [SVG or PNG: Exporting Diagrams for Slides, Docs and Tickets](https://www.markdrop.in/aBuVdV3)
 - [Code Blocks in Markdown: Fences, Language Tags and Long Lines in Print](https://stq7l6oocz9e.pastehtml.assoli.site)
+- [Midjourney export metadata for a deck or a print shop](https://midjourney-download-metadata.deed.page/)
+- [Remove metadata from a Word document before you attach it](https://word-doc-metadata-notes.deed.page/)
+- [ComfyUI metadata sits in the PNG beside the picture](https://text.is/comfyui-workflow-metadata-in-png)
