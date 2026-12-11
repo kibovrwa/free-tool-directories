@@ -109,6 +109,10 @@ A hand-checked list of **87** directories, launch boards and publishing platform
 | [zearches.com](https://zearches.com/) | Yes | — | Manual review | Launch / startup | — |
 | [zenodo.org](https://zenodo.org/) | Yes | — | — | General web directory | — |
 
+## Free hosts for a guide page
+
+Need a long-form page that explains your tool before you submit? See [hosts.md](hosts.md) for free static hosts and example guide pages.
+
 ## Data
 
 Regenerate with `node scripts/sync.mjs <data-dir>`.

@@ -87,6 +87,10 @@ const lines = [...by.values()].sort((a, b) => a.platform.localeCompare(b.platfor
 });
 fs.writeFileSync(new URL('README.md', root), head + lines.join('\n') + `
 
+## Free hosts for a guide page
+
+Need a long-form page that explains your tool before you submit? See [hosts.md](hosts.md) for free static hosts and example guide pages.
+
 ## Data
 
 Regenerate with \`node scripts/sync.mjs <data-dir>\`.
