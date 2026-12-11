@@ -25,6 +25,11 @@ Cloudflare Pages:
 - [When a block design score is the line someone circled](https://wisc-v-block-design-guide.pages.dev/)
 - [How a matrix reasoning score fits the missing piece](https://matrix-reasoning-score-guide.pages.dev/)
 - [What the visual puzzles score shows a parent on a WISC or WAIS report](https://visual-puzzles-index-guide.pages.dev/)
+- [MLS virtual staging rules: how to read the ARMLS, CRMLS and CVR MLS wording](https://mls-virtual-staging-label-wording-guide.pages.dev/)
+- [Is virtual staging legal? What a listing agent should check before publishing](https://virtual-staging-legal-checks-for-agents.pages.dev/)
+- [Virtual staging software checklist: what to compare before you choose a tool](https://virtual-staging-tool-comparison-notes.pages.dev/)
+- [Altered-photo watermark notes for Arizona listings](https://arizona-altered-photo-watermark-notes.pages.dev/)
+- [California AB 723 and listing photos: a pre-publish checklist](https://california-ab723-photo-checklist.pages.dev/)
 
 GitHub Pages:
 - [Preparing the parent meeting for a fluid reasoning index](https://kibovrwa.github.io/fri-classroom-notes/)
@@ -33,3 +38,9 @@ GitHub Pages:
 - [What tutors watch for when the working memory index runs low](https://kibovrwa.github.io/wmi-instruction-notes/)
 - [What a visual spatial index means for hands-on building](https://kibovrwa.github.io/vsi-hands-on-notes/)
 - [A perceptual reasoning index beside a newer report in the family](https://kibovrwa.github.io/wais-pri-profile-notes/)
+- [Notes on the CVR MLS "virtually staged" wording](https://kibovrwa.github.io/cvr-mls-virtually-staged-notes/)
+- [Staged kitchen photos: what has to stay as photographed](https://kibovrwa.github.io/staged-kitchen-photo-limits/)
+- [Free staging previews: what to judge before you pay](https://kibovrwa.github.io/free-staging-preview-notes/)
+
+Cloudflare Workers (`*.workers.dev`, static assets from a Worker):
+- [Caption templates for virtually staged listing photos](https://virtual-staging-caption-templates.phtechgroup.workers.dev/)

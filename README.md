@@ -1,6 +1,6 @@
 # Free tool & AI directories that accept submissions (2026)
 
-A hand-checked list of **87** directories, launch boards and publishing platforms where an indie maker can list a web tool or AI app for free. Every entry was submitted to manually in 2026, and a few rows link a sample published entry so you can see what an approved listing looks like. Links are re-checked by `scripts/sync.mjs`; entries that start returning 404 are removed.
+A hand-checked list of **88** directories, launch boards and publishing platforms where an indie maker can list a web tool or AI app for free. Every entry was submitted to manually in 2026, and a few rows link a sample published entry so you can see what an approved listing looks like. Links are re-checked by `scripts/sync.mjs`; entries that start returning 404 are removed.
 
 ## How to use this list
 
@@ -101,6 +101,7 @@ A hand-checked list of **87** directories, launch boards and publishing platform
 | [tumblr.com](https://www.tumblr.com/) | Yes | — | Manual review | General web directory | — |
 | [uneed.best](https://www.uneed.best/) | Yes | — | — | AI tools | — |
 | [viesearch.com](https://viesearch.com/) | Yes | — | — | AI tools | — |
+| [velog.io](https://velog.io/) | Yes | Yes | — | Articles / blogs | — |
 | [waywuygan.xyz](https://waywuygan.xyz/) | Yes | — | — | AI tools | — |
 | [websitelaunches.com](https://websitelaunches.com/) | Yes | No | Instant | Launch / startup | [sample](https://websitelaunches.com/site/chatgpt2word.com) |
 | [wikiindex.org](https://wikiindex.org/) | Yes | — | — | General web directory | — |
