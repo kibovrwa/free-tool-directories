@@ -6,6 +6,10 @@ Most directories in the main list want a page that explains what your tool does.
 |---|---|---|---|---|---|
 | Cloudflare Pages (`*.pages.dev`) | Yes | Yes (Cloudflare account) | `wrangler pages deploy <dir>` | Yes | Each project gets its own subdomain; no injected badge or scripts |
 | GitHub Pages (`<user>.github.io/<repo>`) | Yes | Yes (GitHub account) | `git push` + enable Pages | Yes, but crawlers only read the robots.txt at the host root | Project sites share the user subdomain |
+| Cloudflare Workers (`*.workers.dev`) | Yes | Yes (Cloudflare account) | `wrangler deploy` with an `assets` directory | Yes | Static assets only, so no Worker code runs per request |
+| memos.page | Yes | No | One `POST` of raw Markdown | No | Immutable; no edit after publishing; renders Markdown links as normal links |
+| markdrop.in | Yes | No | `POST` to its documents API | No | Send Markdown, not a full HTML page: full HTML documents are only rendered client-side |
+| pastehtml.assoli.site | Yes | No | `POST` of an HTML file | No | Each paste gets its own subdomain; keep the update token to edit later |
 
 ## What a good guide page looks like
 
@@ -30,6 +34,17 @@ Cloudflare Pages:
 - [Virtual staging software checklist: what to compare before you choose a tool](https://virtual-staging-tool-comparison-notes.pages.dev/)
 - [Altered-photo watermark notes for Arizona listings](https://arizona-altered-photo-watermark-notes.pages.dev/)
 - [California AB 723 and listing photos: a pre-publish checklist](https://california-ab723-photo-checklist.pages.dev/)
+- [How to Open an MD File on Windows, Mac, ChromeOS or a Phone](https://open-md-file-guide.pages.dev/)
+- [Markdown to PDF: Paper Size, Margins and Page Breaks That Behave](https://markdown-pdf-page-setup.pages.dev/)
+- [Markdown to Word: Handing a .md Note to Someone Who Lives in Word](https://markdown-to-word-handoff.pages.dev/)
+- [Mermaid Flowchart Syntax: A Practical Primer With Working Examples](https://mermaid-flowchart-primer.pages.dev/)
+- [Markdown Tables to Excel or CSV: Getting Rows Out of a Note](https://markdown-table-to-excel.pages.dev/)
+- [Math in Markdown: Writing Formulas With Dollar Signs and KaTeX](https://markdown-math-katex-notes.pages.dev/)
+- [How to Read a Long Markdown Spec Without Losing Your Place](https://long-markdown-reading.pages.dev/)
+- [README Checklist: Writing a Project README in Markdown That People Finish](https://readme-checklist-notes.pages.dev/)
+- [Mermaid Sequence Diagrams for API Documentation](https://mermaid-sequence-api-docs.pages.dev/)
+- [Markdown to HTML: Copying a Note Into a CMS, Email or Docs Site](https://markdown-to-html-notes.pages.dev/)
+- [Turning an AI Assistant's Markdown Reply Into a Readable Document](https://ai-reply-markdown-cleanup.pages.dev/)
 
 GitHub Pages:
 - [Preparing the parent meeting for a fluid reasoning index](https://kibovrwa.github.io/fri-classroom-notes/)
@@ -41,6 +56,16 @@ GitHub Pages:
 - [Notes on the CVR MLS "virtually staged" wording](https://kibovrwa.github.io/cvr-mls-virtually-staged-notes/)
 - [Staged kitchen photos: what has to stay as photographed](https://kibovrwa.github.io/staged-kitchen-photo-limits/)
 - [Free staging previews: what to judge before you pay](https://kibovrwa.github.io/free-staging-preview-notes/)
+- [Printing a Markdown Note: Browser Print Dialog Settings Explained](https://kibovrwa.github.io/markdown-print-settings/)
 
 Cloudflare Workers (`*.workers.dev`, static assets from a Worker):
 - [Caption templates for virtually staged listing photos](https://virtual-staging-caption-templates.phtechgroup.workers.dev/)
+- [GitHub Flavored Markdown Cheat Sheet: Tables, Task Lists, Footnotes and Alerts](https://gfm-cheatsheet-notes.phtechgroup.workers.dev/)
+- [Previewing Confidential Markdown Without Uploading It](https://private-markdown-preview.phtechgroup.workers.dev/)
+- [Mermaid Gantt Charts for Small Project Plans](https://mermaid-gantt-plans.phtechgroup.workers.dev/)
+- [Reading a Folder of Markdown Notes in the Browser](https://markdown-folder-reading.phtechgroup.workers.dev/)
+
+No-login hosts (memos.page, markdrop.in, pastehtml.assoli.site):
+- [A Markdown Meeting Notes Template That Stays Readable](https://memos.page/cc192e4b-4776-4190-96ed-a7f64703545c)
+- [SVG or PNG: Exporting Diagrams for Slides, Docs and Tickets](https://www.markdrop.in/aBuVdV3)
+- [Code Blocks in Markdown: Fences, Language Tags and Long Lines in Print](https://stq7l6oocz9e.pastehtml.assoli.site)
